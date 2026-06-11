@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edge Sidebar History Migration"
+  short_description: "Migrate Edge sidebar links to SSP."
+  default_prompt: "Recover Microsoft Edge Sidebar/App Tower links from an Edge profile or exported list and generate a Side Shortcuts Popout import backup."
