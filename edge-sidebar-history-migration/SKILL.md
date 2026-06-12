@@ -53,6 +53,12 @@ Edge 149 removes the built-in sidebar app list UI. Direct export still works whe
 
 Do not infer missing URLs from titles unless the user explicitly asks for best-effort reconstruction.
 
+## Direct Extension Storage Repair
+
+Prefer the CLI backup import path. If the installed Side Shortcuts Popout extension must be repaired through `chrome.storage` directly, write the same shortcut array to both `chrome.storage.local.shortcuts` and `chrome.storage.sync.shortcuts`, then remove `chrome.storage.local.shortcutsLocalSeed`.
+
+Verify both storage areas have the same shortcut count after writing. A stale first-install seed marker can let an empty or default sync list hide or clear restored local shortcuts in older extension builds.
+
 ## Verification
 
 Run the bundled black-box tests after changing scripts:
